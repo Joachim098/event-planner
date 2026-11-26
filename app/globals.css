@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 239 244 253;
+  --card: 255 255 255;
+  --ink: 22 30 54;
+  --mute: 100 110 140;
+  --line: 226 231 243;
+  --brand: 37 99 235;
+  --soft: 233 240 255;
+}
+.dark {
+  --bg: 12 16 30;
+  --card: 21 27 46;
+  --ink: 232 236 248;
+  --mute: 150 160 190;
+  --line: 40 48 74;
+  --brand: 91 140 255;
+  --soft: 30 40 72;
+}
+body {
+  @apply overflow-x-hidden bg-bg font-sans text-ink;
+}
+input,
+textarea,
+select {
+  @apply w-full rounded-lg border border-line bg-card px-3 py-2 my-1 text-base sm:text-sm;
+}
+:focus-visible {
+  @apply outline outline-2 outline-offset-2 outline-brand;
+}
+.btn {
+  @apply min-h-10 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors sm:min-h-0;
+}
+.btn-primary {
+  @apply btn bg-brand text-white hover:opacity-90;
+}
+.btn-ghost {
+  @apply btn border border-line bg-card hover:bg-soft;
+}
+.card {
+  @apply rounded-2xl bg-card p-3 shadow-sm sm:p-4;
+}
